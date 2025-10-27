@@ -1,6 +1,6 @@
 function mulitploArreglo(arreglo, num) {
     const arr = []
-    //Se invierten las posiciones en el nuevo arreglo
+    //Se guarda en un nuevo arreglo los elementos multiplos y se cuenta al final
     for (let i = 0; i <= arreglo.length; i++) {
         if (arreglo[i] % num == 0) arr.push(arreglo[i]);
     }
